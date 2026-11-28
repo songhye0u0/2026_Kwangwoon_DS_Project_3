@@ -12,7 +12,7 @@
 **2026-11-09 :**
 - Initial upload
 **2026-11-28 :**
-- TEXT파일 LF형식으로 수정
+- .txt파일 LF형식으로 수정
 ---
 
 ## Due Date
